@@ -1,0 +1,5 @@
+{
+  "name": "SciCover Gen",
+  "description": "Generate professional scientific journal covers from research paper abstracts using Gemini and Imagen.",
+  "requestFramePermissions": []
+}
